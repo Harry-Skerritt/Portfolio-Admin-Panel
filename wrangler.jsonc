@@ -1,13 +1,22 @@
 {
-	"compatibility_date": "2026-04-29",
-	"compatibility_flags": ["global_fetch_strictly_public"],
 	"name": "portfolio-admin-panel",
 	"main": "@astrojs/cloudflare/entrypoints/server",
+	"compatibility_date": "2026-04-29",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
 	"assets": {
 		"directory": "./dist",
 		"binding": "ASSETS"
 	},
 	"observability": {
 		"enabled": true
-	}
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "admin-db",
+			"database_id": "ce57e1bd-925a-4bb6-9e97-733b57c6100a"
+		}
+	]
 }

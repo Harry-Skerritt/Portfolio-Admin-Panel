@@ -19,6 +19,7 @@
 		"astro": "^6.1.10"
 	},
 	"devDependencies": {
+		"@types/node": "^25.6.0",
 		"wrangler": "^4.86.0"
 	},
 	"overrides": {
